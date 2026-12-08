@@ -1,16 +1,35 @@
-## Hi there 👋
+👋 Hello, I'm Ouis Benamar
 
-<!--
-**benamarouis11-byte/benamarouis11-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ويس بنعمر | Software Developer & Cybersecurity Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm Ouis Benamar, an independent developer interested in software development, cybersecurity, Linux systems, Android development, and digital security.
+
+🚀 Projects
+
+- GHOST OUIS TRACK – Personal software project.
+- EVIL-DROID PY V12 – Android-related development project.
+
+💻 Technical Interests
+
+- Python Programming
+- Linux & Kali Linux
+- Android Development
+- Cybersecurity
+- Network Security
+- Defensive Security Research
+
+🌍 About Me | نبذة عني
+
+أنا ويس بنعمر، مطور مهتم بالبرمجة والأمن السيبراني وأنظمة Linux وتطوير تطبيقات Android.
+
+أسعى إلى تطوير مهاراتي التقنية وبناء مشاريع برمجية ودراسة تقنيات الحماية والأمن الرقمي.
+
+🔗 Find Me
+
+- GitHub: https://github.com/benamarouis11-byte
+
+---
+
+Learning • Building • Innovating
